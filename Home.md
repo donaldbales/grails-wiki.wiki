@@ -2,15 +2,15 @@
 
 ## Grails Scaffolded Controller to Rails Actions
 
-| Grails           | Rails            |   |   |   |
-|----------------- |------------------|---|---|---|
-| index            | index            |   |   |   |
-| show             | show             |   |   |   |
-| create -> save   | new    -> create |   |   |   |
-| save             | create           |   |   |   |
-| edit   -> update | edit   -> update |   |   |   |
-| update           | update           |   |   |   |
-| delete           | destroy          |   |   |   |
+| Grails           | Rails            | Method |   |   |
+|----------------- |------------------|--------|---|---|
+| index            | index            | GET    |   |   |
+| show             | show             | GET    |   |   |
+| create -> save   | new    -> create | GET    |   |   |
+| save             | create           | POST   |   |   |
+| edit   -> update | edit   -> update | GET    |   |   |
+| update           | update           | PUT    |   |   |
+| delete           | destroy          | DELETE |   |   |
 
 <pre>
 No Relationship (People and Genders)
