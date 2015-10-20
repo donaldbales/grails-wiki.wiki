@@ -1,5 +1,17 @@
 # My Grails Notes
 
+## Grails Scaffolded Controller to Rails Actions
+
+| Grails           | Rails            |   |   |   |
+|----------------- |------------------|---|---|---|
+| index            | index            |   |   |   |
+| show             | show             |   |   |   |
+| create -> save   | new    -> create |   |   |   |
+| save             | create           |   |   |   |
+| edit   -> update | edit   -> update |   |   |   |
+| update           | update           |   |   |   |
+| delete           | destroy          |   |   |   |
+
 <pre>
 No Relationship (People and Genders)
 
